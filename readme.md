@@ -30,7 +30,7 @@ Neither step runs Gradle, so both happen without `gradleWrapper`:
 Run self-hosted Renovate against this repository without setting `allowedUnsafeExecutions`, for example:
 
 ```sh
-RENOVATE_TOKEN=<token> pnpm dlx renovate --platform=github <owner>/gradle-reproduction
+RENOVATE_TOKEN=<token> pnpm dlx renovate --platform=github jvmdc/gradle-reproduction
 ```
 
 Then look at the Gradle Wrapper update PR.
