@@ -7,6 +7,7 @@ Minimal reproduction for [renovatebot/renovate discussion #49012](https://github
 - `gradle/wrapper/gradle-wrapper.properties` points at Gradle 8.10.2 and sets `distributionSha256Sum`.
 - `build.gradle` configures the `wrapper` task with the same `gradleVersion` and `distributionSha256Sum`.
 - `renovate.json` only enables the `gradle-wrapper` manager.
+- `.github/workflows/gradle.yml` runs `./gradlew --version` on every PR, which downloads the distribution and verifies `distributionSha256Sum`.
 - Renovate runs self-hosted with the default `allowedUnsafeExecutions`, so `gradleWrapper` isn't allowed.
 
 ## Current behaviour
